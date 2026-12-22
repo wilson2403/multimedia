@@ -1,0 +1,3 @@
+2026-12-22T16:10:00.120Z INFO  [AllowlistedTestRunner] Starting execution testId=meetings-unit-high07
+2026-12-22T16:10:00.516Z PASS  [CTA-HIGH-07] 5 canonical RBAC sessions verified in 396ms
+2026-12-22T16:10:00.990Z WARN  [LeaseWatchdog] HIGH68A-LOG-MARKER-9920 background timer active
