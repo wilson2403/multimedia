@@ -1,0 +1,3 @@
+CTA-STUDIO-HIGH-68A TXT CHECKPOINT
+Clave de prueba verificada: HIGH68A-TXT-MARKER-7741
+Servicio objetivo: Evidence Hub (:3000) y Meetings Bridge (:3990).
